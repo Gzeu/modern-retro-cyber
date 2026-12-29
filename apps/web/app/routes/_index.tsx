@@ -1,5 +1,5 @@
 import { Brand, Button, Card, Badge } from "@modern-retro-cyber/ui";
-import { APP_NAME, THEME, VERSION } from "@modern-retro-cyber/config";
+import { THEME, VERSION } from "@modern-retro-cyber/config";
 import { Link } from "@remix-run/react";
 import type { MetaFunction } from "@remix-run/node";
 

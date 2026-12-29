@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Brand, Card } from "@modern-retro-cyber/ui";
 import TokenMinerGame from "@modern-retro-cyber/ui/src/gaming/TokenMinerGame";
 import { THEME } from "@modern-retro-cyber/config";
