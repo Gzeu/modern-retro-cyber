@@ -40,7 +40,9 @@ jobs:
           registry-url: 'https://registry.npmjs.org'
           
       - name: 📦 Install dependencies
-        run: pnpm install --no-frozen-lockfile --config.child-concurrency=1
+        run: pnpm config set child-concurrency 1 --location project
+      - name: 📦 Install dependencies (serialized postinstall)
+        run: pnpm install --no-frozen-lockfile
         
       - name: 🏢 Build packages
         run: pnpm build
