@@ -2,6 +2,7 @@
   "extends": "@modern-retro-cyber/tsconfig/base.json",
   "compilerOptions": {
     "outDir": "dist",
+    "rootDir": "src",
     "declaration": true,
     "composite": true
   },
