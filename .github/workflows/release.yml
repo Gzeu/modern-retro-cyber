@@ -31,19 +31,18 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           
       - name: 🔧 Setup pnpm
-        uses: pnpm/action-setup@v2
-        with:
-          version: 9
+        uses: pnpm/action-setup@v4
           
       - name: 🔧 Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20.x
-          cache: 'pnpm'
           registry-url: 'https://registry.npmjs.org'
           
       - name: 📦 Install dependencies
-        run: pnpm install --frozen-lockfile
+        run: pnpm config set child-concurrency 1 --location project
+      - name: 📦 Install dependencies (serialized postinstall)
+        run: pnpm install --no-frozen-lockfile
         
       - name: 🏢 Build packages
         run: pnpm build
