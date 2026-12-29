@@ -117,7 +117,7 @@ jobs:
         run: pnpm install --no-frozen-lockfile
         
       - name: 🏢 Build ${{ matrix.app }} app
-        run: pnpm --filter ${{ matrix.app }} build
+        run: pnpm --filter "${{ matrix.app }}..." build
         
       - name: 📦 Upload build artifacts
         uses: actions/upload-artifact@v4
