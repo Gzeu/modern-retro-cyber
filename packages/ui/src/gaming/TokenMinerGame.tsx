@@ -155,10 +155,7 @@ const MiningRig: React.FC<MiningRigProps> = ({
         <Button 
           variant="secondary" 
           size="small"
-          onClick={(e) => {
-            e?.stopPropagation();
-            onUpgrade();
-          }}
+          onClick={() => onUpgrade()}
           disabled={gameState.tokens < gameState.upgradeCost}
         >
           Upgrade ({gameState.upgradeCost} MRC)
@@ -405,7 +402,7 @@ const TokenMinerGame: React.FC<{
       </Card>
 
       {/* Add CSS animations */}
-      <style jsx>{`
+      <style>{`
         @keyframes particleFloat {
           0% { 
             opacity: 1; 

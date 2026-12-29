@@ -84,9 +84,9 @@ contract ModernRetroCyberToken is ERC20, ERC20Permit, ERC20Burnable, Ownable, Re
             currentLevel = 1;
         }
         
-        // Calculate mining reward based on level
-        uint256 levelBonus = (currentLevel * levelMultiplier) / 100;
-        uint256 miningReward = (_amount * baseMiningRate / 1 ether) * levelBonus / 100;
+        // Calculate mining reward based on level (levelMultiplier is a percentage, e.g. 150 = 1.5x)
+        uint256 levelPercent = currentLevel * levelMultiplier;
+        uint256 miningReward = (_amount * baseMiningRate * levelPercent) / (1 ether * 100);
         
         // Check max supply
         if (totalSupply() + miningReward > MAX_SUPPLY) {
@@ -160,8 +160,8 @@ contract ModernRetroCyberToken is ERC20, ERC20Permit, ERC20Burnable, Ownable, Re
         returns (uint256) 
     {
         uint256 level = playerLevel[_player] == 0 ? 1 : playerLevel[_player];
-        uint256 levelBonus = (level * levelMultiplier) / 100;
-        return (_baseAmount * baseMiningRate / 1 ether) * levelBonus / 100;
+        uint256 levelPercent = level * levelMultiplier;
+        return (_baseAmount * baseMiningRate * levelPercent) / (1 ether * 100);
     }
     
     // Owner functions
