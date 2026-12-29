@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { Brand, Card } from "@modern-retro-cyber/ui";
-import TokenMinerGame from "@modern-retro-cyber/ui/src/gaming/TokenMinerGame";
+import { Brand, Card, TokenMinerGame } from "@modern-retro-cyber/ui";
 import { THEME } from "@modern-retro-cyber/config";
 import type { MetaFunction } from "@remix-run/node";
 import { Link } from "@remix-run/react";
