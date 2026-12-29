@@ -30,7 +30,8 @@
     "rimraf": "^5.0.7",
     "@changesets/cli": "^2.27.0",
     "@typescript-eslint/parser": "^6.21.0",
-    "@typescript-eslint/eslint-plugin": "^6.21.0"
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@nomicfoundation/edr-linux-x64-gnu": "0.26.0"
   },
   "keywords": [
     "monorepo",
@@ -55,8 +56,5 @@
     "type": "git",
     "url": "https://github.com/Gzeu/modern-retro-cyber.git"
   },
-  "license": "MIT",
-  "optionalDependencies": {
-    "@nomicfoundation/edr-linux-x64-gnu": "0.26.0"
-  }
+  "license": "MIT"
 }

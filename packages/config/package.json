@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "typescript": "^5.6.3",
-    "rimraf": "^5.0.7"
+    "rimraf": "^5.0.7",
+    "@modern-retro-cyber/tsconfig": "workspace:*"
   }
 }
